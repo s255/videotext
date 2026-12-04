@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Videotext</string>
+    <string name="widget_description">Aufgaben im Videotext. Größe auf dem Desktop frei einstellbar.</string>
+</resources>
